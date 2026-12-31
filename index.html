@@ -642,6 +642,25 @@
   .p53-lesson-meta { margin-top: 3px; font-size: 12px; line-height: 18px; color: var(--text3); }
   .p53-lesson-actions { display: flex; gap: 8px; flex: none; }
   .p53-lesson-actions .btn { min-width: 76px; height: 38px; padding: 0 14px; }
+  .p53-lessons-flat { gap: 9px; }
+  .p53-lesson.done { background: #F6FBF4; border-color: rgba(74, 150, 96, .28); }
+  .p53-lesson.read-done { background: #F7F9FC; }
+  .p53-lesson.read-new, .p53-lesson.reading { background: #FCFAF4; border-color: rgba(189, 143, 55, .22); }
+  .p53-status { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; vertical-align: 2px; white-space: nowrap; }
+  .p53-status.done, .p53-status.read-done { background: #E8F5E9; color: #2E7D32; }
+  .p53-status.doing { background: #FFF4E0; color: #A66300; }
+  .p53-status.reading, .p53-status.read-new { background: #F5EFE2; color: #8A6416; }
+  .p53-resume { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 12px; padding: 11px 14px; border-radius: 14px; background: linear-gradient(135deg, #F3EEFF, #FBF7FF); border: 1px solid rgba(118, 86, 217, .18); }
+  .p53-resume-copy { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-width: 0; flex: 1; }
+  .p53-resume-copy b { font-size: 14px; color: var(--text); }
+  .p53-resume-copy > span:last-child { font-size: 12px; color: var(--text3); }
+  .p53-resume-tag { padding: 3px 8px; border-radius: 7px; background: var(--purple); color: #fff; font-size: 11px; font-weight: 600; white-space: nowrap; }
+  .p53-reader-page-label { display: inline-block; margin-top: 12px; padding: 4px 10px; border-radius: 8px; background: var(--purple-soft); color: var(--purple); font-size: 12px; font-weight: 600; }
+  .p53-reader-page-label + .p53-reader-page { margin-top: 8px; }
+  .p53-reader-note { display: inline-block; margin-top: 8px; padding: 3px 9px; border-radius: 7px; background: #FFF4E0; color: #A66300; font-size: 12px; font-weight: 600; }
+  .p53-reader-nav { flex-wrap: wrap; align-items: center; }
+  .p53-read-done-tag { font-size: 13px; font-weight: 600; color: #2E7D32; padding: 8px 12px; border-radius: 10px; background: #E8F5E9; white-space: nowrap; }
+  .p53-reader-actions { display: flex; justify-content: flex-end; margin-top: 12px; }
   .p53-soon { display: flex; align-items: flex-start; gap: 14px; padding: 14px; border-radius: 14px; background: var(--card-2); margin-top: 10px; }
   .p53-lib .p53-mat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; margin-top: 10px; }
   .p53-mat { padding: 9px 11px; border-radius: 12px; border: 1px solid var(--line); background: var(--card-2); min-width: 0; }
@@ -773,6 +792,8 @@
     .p53-quiz { padding: 15px 14px 18px; }
     .p53-lesson-actions { width: 100%; }
     .p53-lesson-actions .btn { flex: 1; }
+    .p53-reader-nav .btn { flex: 1 1 40%; min-width: 0; }
+    .p53-reader-nav .p53-read-done-tag { order: 3; flex: 1 1 100%; text-align: center; }
   }
 
   @media (prefers-reduced-motion: reduce) {
