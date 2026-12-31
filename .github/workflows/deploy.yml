@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fetch and unpack site
         run: |
-          curl -L --retry 5 --retry-delay 3 -o /tmp/site.zip "https://aka.doubaocdn.com/s/bxV3Cv7l6L"
+          curl -L --retry 5 --retry-delay 3 -o /tmp/site.zip "https://aka.doubaocdn.com/s/xeRO7epDaI"
           mkdir -p /tmp/site
           unzip -q -o /tmp/site.zip -d /tmp/site
           ls -la /tmp/site
