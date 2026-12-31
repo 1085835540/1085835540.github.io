@@ -680,6 +680,28 @@
   .p53-reader-hint { margin-top: 10px; font-size: 12px; color: var(--text3); line-height: 18px; }
   .p53-reader-page { margin-top: 12px; padding: 16px 18px; border-radius: 14px; background: var(--card-2); }
   .p53-reader-page p { margin: 0 0 7px; font-size: 15px; line-height: 26px; color: var(--text); word-break: break-word; }
+
+  /* 原题页面图片与答题对照原图 */
+  .p53-reader-pic { margin-top: 10px; border-radius: 14px; overflow: hidden; background: #fff; border: 1px solid var(--line); box-shadow: 0 2px 8px rgba(30, 20, 60, .06); }
+  .p53-reader-pic img { display: block; width: 100%; height: auto; background: #fff; }
+  .p53-reader-pic.missing { padding: 14px 16px; background: var(--card-2); }
+  .p53-reader-pic.missing::after { content: '图片暂时没加载出来，可以展开下面的识别文字对照。'; font-size: 13px; color: var(--text3); line-height: 20px; }
+  .p53-ocr-details { margin-top: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); overflow: hidden; }
+  .p53-ocr-details summary { padding: 10px 14px; cursor: pointer; font-size: 13px; color: var(--text2); font-weight: 600; list-style: none; }
+  .p53-ocr-details summary::-webkit-details-marker { display: none; }
+  .p53-ocr-details summary::before { content: '▸ '; color: var(--text3); }
+  .p53-ocr-details[open] summary::before { content: '▾ '; }
+  .p53-ocr-details[open] summary { border-bottom: 1px solid var(--line); }
+  .p53-ocr-details .p53-reader-page { margin-top: 0; border-radius: 0; }
+  .p53-quiz-tools { display: flex; justify-content: flex-end; margin: -6px 0 8px; }
+  .p53-quiz-imgbox { margin: 10px 0 14px; padding: 8px; border-radius: 14px; border: 1px solid rgba(117, 86, 217, .28); background: var(--purple-soft); }
+  .p53-quiz-imgbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; font-size: 12px; color: var(--purple); font-weight: 600; }
+  .p53-quiz-imgbar .btn { height: 34px; padding: 0 10px; }
+  .p53-quiz-imgbar .btn:disabled { opacity: .45; }
+  .p53-quiz-imgscroll { max-height: 62vh; overflow: auto; -webkit-overflow-scrolling: touch; border-radius: 10px; background: #fff; }
+  .p53-quiz-imgscroll img { display: block; width: 100%; height: auto; }
+  .p53-quiz-imgscroll.missing::after { content: '图片没加载出来，请稍后再试。'; display: block; padding: 20px; color: var(--text3); font-size: 13px; }
+  .p53-pic-missing { padding: 18px; font-size: 13px; color: var(--text3); text-align: center; }
   .p53-reader-empty { color: var(--text3) !important; }
   .p53-reader-nav { display: flex; justify-content: space-between; gap: 10px; margin-top: 14px; }
   .p53-reader-nav .btn { min-width: 120px; height: 44px; }
