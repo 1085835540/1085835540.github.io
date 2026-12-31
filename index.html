@@ -822,6 +822,86 @@
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
   }
+
+  /* 英语 · 牛津树 1–3 阶 */
+  .ox-card { padding: 16px 18px; }
+  .ox-hero-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .ox-hero-copy { flex: 1 1 260px; min-width: 0; }
+  .ox-hero-sub { margin-top: 4px; font-size: 12px; line-height: 19px; color: var(--text2); }
+  .ox-stat { flex: none; padding: 8px 12px; border-radius: 12px; background: var(--accent-soft, #EAE4FF); color: var(--accent); font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .ox-stat b { font-size: 20px; }
+  .ox-resume { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 10px; padding: 11px 14px; border-radius: 14px; background: linear-gradient(135deg, #F1FBF8, #F7FFFB); border: 1px solid rgba(42, 145, 122, .18); }
+  .ox-resume-copy { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-width: 0; flex: 1; }
+  .ox-resume-copy b { font-size: 14px; color: var(--text); line-height: 21px; }
+  .ox-legend { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .ox-legend-note { flex: 1 1 200px; font-size: 11px; color: var(--text3); line-height: 17px; }
+  .ox-tag { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 10px; line-height: 16px; font-weight: 600; white-space: nowrap; }
+  .ox-tag.audio { background: #EAF6F4; color: #1F7A6A; }
+  .ox-tag.video { background: #EEF0FF; color: #4755B8; }
+  .ox-tag.video.off { background: #F2F1F4; color: #7B7788; }
+  .ox-tag.text { background: #FFF4E0; color: #A66300; }
+  .ox-tag.ws { background: #EAF4FF; color: #2767A8; }
+  .ox-tag.ans { background: #E8F5E9; color: #2E7D32; }
+  .ox-all { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 12px; }
+  .ox-all > summary { cursor: pointer; font-size: 14px; font-weight: 600; color: var(--accent); padding: 6px 2px; list-style: none; }
+  .ox-all > summary::-webkit-details-marker { display: none; }
+  .ox-all > summary::before { content: '▸ '; }
+  .ox-all[open] > summary::before { content: '▾ '; }
+  .ox-stage-block { margin-top: 14px; }
+  .ox-stage-head { padding: 10px 12px; border-radius: 12px; background: #EAF6F4; border: 1px solid rgba(42, 145, 122, .18); margin-bottom: 8px; }
+  .ox-stage-head b { display: block; font-size: 14px; color: #1F6F60; }
+  .ox-stage-head span { display: block; margin-top: 2px; font-size: 11px; line-height: 17px; color: #4D746D; }
+  .ox-week-block { margin-top: 10px; }
+  .ox-week-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 7px 10px; border-radius: 10px; background: var(--card-2); margin-bottom: 6px; }
+  .ox-week-name { display: flex; align-items: baseline; gap: 8px; font-size: 12px; color: var(--text3); }
+  .ox-week-name b { font-size: 13px; color: var(--text); }
+  .ox-week-tools { display: flex; gap: 6px; flex-wrap: wrap; }
+  .ox-mini { border: 1px solid var(--line); background: var(--card); color: var(--text2); border-radius: 8px; height: 28px; padding: 0 8px; font-size: 11px; font-weight: 600; white-space: nowrap; }
+  .ox-week-days { display: flex; flex-direction: column; gap: 6px; }
+  .ox-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+  .ox-row.done { background: #F6FBF4; border-color: rgba(74, 150, 96, .25); }
+  .ox-row.current { border-color: rgba(42, 145, 122, .4); box-shadow: 0 2px 8px rgba(42, 145, 122, .08); }
+  .ox-row-main { flex: 1; min-width: 0; }
+  .ox-row-label { font-size: 10px; color: var(--text3); line-height: 15px; }
+  .ox-row-title { font-size: 14px; line-height: 20px; font-weight: 600; color: var(--text); margin-top: 1px; }
+  .ox-row-tags { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 4px; }
+  .ox-row-btn { flex: none; min-width: 72px; }
+  .ox-lesson { padding: 16px 18px; }
+  .ox-navrow { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+  .ox-pos { font-size: 12px; color: var(--text3); white-space: nowrap; }
+  .ox-lesson-head { margin-bottom: 10px; }
+  .ox-pill { display: inline-block; padding: 3px 9px; border-radius: 7px; background: #EAF6F4; color: #1F6F60; font-size: 11px; font-weight: 600; margin-bottom: 5px; }
+  .ox-lesson-title { margin: 0; font-size: 19px; line-height: 27px; font-weight: 700; color: var(--text); }
+  .ox-lesson-meta { margin-top: 3px; font-size: 12px; line-height: 18px; color: var(--text3); }
+  .ox-done-banner { margin: 8px 0; padding: 8px 12px; border-radius: 10px; background: #E8F5E9; color: #2E7D32; font-size: 13px; font-weight: 600; }
+  .ox-note { margin: 8px 0; padding: 9px 12px; border-radius: 10px; background: #FFF4E0; color: #8A5A00; font-size: 12px; line-height: 19px; }
+  .ox-media { display: flex; flex-direction: column; gap: 10px; margin: 10px 0 12px; }
+  .ox-media-block { padding: 12px; border-radius: 14px; background: var(--card-2); border: 1px solid var(--line); }
+  .ox-media-title { font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 7px; }
+  .ox-audio { width: 100%; height: 42px; }
+  .ox-video { width: 100%; max-height: 60vh; border-radius: 10px; background: #000; display: block; }
+  .ox-media-hint { margin-top: 6px; font-size: 11px; color: var(--text3); line-height: 17px; }
+  .ox-online-note .ox-note { margin: 0; }
+  .ox-tts-row { display: flex; justify-content: flex-start; }
+  .ox-read-card { margin: 12px 0; padding: 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); }
+  .ox-read-title { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+  .ox-main-pic { display: block; margin-bottom: 8px; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+  .ox-main-pic img { display: block; width: 100%; height: auto; }
+  .ox-read-hint { font-size: 11px; color: var(--text3); line-height: 17px; margin-top: 4px; }
+  .ox-ocr-text { padding: 10px 13px; font-size: 13px; line-height: 21px; color: var(--text2); }
+  .ox-ocr-text p { margin: 0 0 4px; }
+  .ox-empty-day { padding: 14px; border-radius: 12px; background: var(--card-2); font-size: 13px; line-height: 20px; color: var(--text2); }
+  .ox-res-card { margin: 12px 0; padding: 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--card-2); }
+  .ox-res-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+  .ox-res-btns .btn { height: 38px; padding: 0 12px; font-size: 13px; }
+  .ox-foot-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+  .ox-navbtns { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; }
+  .ox-reader .p53-reader-pic a { display: block; }
+  @media (max-width: 560px) {
+    .ox-row { flex-wrap: wrap; }
+    .ox-row-btn { width: 100%; }
+  }
+
 </style>
 </head>
 <body>
